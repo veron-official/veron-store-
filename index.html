@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><meta name="description" content="VÉRON — Beyond the Ordinary. Discover the collection.">
+<title>VÉRON — Beyond the Ordinary</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="wordmark" href="#" aria-label="VÉRON home">VÉRON<span>®</span></a>
+  <nav><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#social">Follow us</a></nav>
+  <div class="actions"><button id="accountBtn" class="text-btn">ACCOUNT</button><button id="cartBtn" class="cart-btn">BAG <span id="cartCount">0</span></button></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">THE NEW STANDARD</p><h1>BEYOND<br><em>THE ORDINARY.</em></h1><p class="hero-sub">A considered approach to everyday essentials.</p><a class="light-button" href="#collection">EXPLORE COLLECTION <span>↗</span></a></div>
+ <div class="hero-art"><div class="orbit"></div><div class="hero-v">V</div><div class="hero-caption">VÉRON / EST. 2026</div></div>
+ <div class="hero-index">01 — 03</div>
+</section>
+<section class="ticker"><span>VÉRON</span><b>✦</b><span>EXCELLENCE</span><b>✦</b><span>CONFIDENCE</span><b>✦</b><span>ELEGANCE</span><b>✦</b><span>STRENGTH</span><b>✦</b><span>LUXURY</span></section>
+<section class="collection section" id="collection">
+ <div class="section-head"><div><p class="eyebrow">CURATED FOR YOU</p><h2>THE COLLECTION</h2></div><p class="muted">Essential pieces. Distinct identity.</p></div>
+ <div class="filters"><button class="filter active" data-filter="All">ALL</button><button class="filter" data-filter="Tops">TOPS</button><button class="filter" data-filter="Outerwear">OUTERWEAR</button><button class="filter" data-filter="Bottoms">BOTTOMS</button></div>
+ <div id="products" class="product-grid"></div>
+ <p class="demo-note" id="demoNote">Preview catalog — replace sample items with VÉRON’s confirmed products before launch.</p>
+</section>
+<section class="manifesto" id="story"><p class="eyebrow">THE VÉRON MINDSET</p><h2>LESS, BUT<br><em>NEVER ORDINARY.</em></h2><p>Excellence in every detail. Confidence in every move. Elegance without excess.</p><div class="values"><span>01 / EXCELLENCE</span><span>02 / CONFIDENCE</span><span>03 / ELEGANCE</span><span>04 / STRENGTH</span><span>05 / LUXURY</span></div></section>
+<section class="social section" id="social"><p class="eyebrow">STAY CONNECTED</p><h2>FOLLOW THE<br>VÉRON WORLD.</h2><div class="social-links"><a id="instagramLink" href="#" target="_blank" rel="noopener">INSTAGRAM ↗</a><a id="tiktokLink" href="#" target="_blank" rel="noopener">TIKTOK ↗</a></div><p class="muted">Social links become active after adding the official profile URLs in the site settings.</p></section>
+</main>
+<footer><a class="wordmark" href="#">VÉRON<span>®</span></a><span>BEYOND THE ORDINARY</span><span>© 2026 VÉRON. ALL RIGHTS RESERVED.</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><h3>YOUR BAG</h3><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"><p class="muted">Your bag is empty.</p></div><div class="drawer-bottom"><div class="total"><span>SUBTOTAL</span><strong id="subtotal">EGP 0</strong></div><button class="light-button full" id="checkoutBtn">CONTINUE TO CHECKOUT</button><p class="tiny">Shipping and final details are confirmed with the store.</p></div></aside>
+<aside class="drawer" id="accountDrawer"><div class="drawer-head"><h3>YOUR ACCOUNT</h3><button class="close" data-close>×</button></div><div class="drawer-form"><p class="muted">Account sign-in will be activated when secure customer authentication is connected.</p><label>Email address<input type="email" placeholder="you@example.com" disabled></label><label>Password<input type="password" placeholder="••••••••" disabled></label><button class="light-button full" disabled>COMING SOON</button></div></aside>
+<div class="modal" id="checkoutModal"><div class="modal-card"><button class="close modal-close" data-close>×</button><p class="eyebrow">ALMOST YOURS</p><h3>ORDER DETAILS</h3><form id="checkoutForm">
+<label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Phone number<input name="phone" required type="tel" maxlength="25" autocomplete="tel"></label>
+<label>Governorate / City<input name="city" required maxlength="80"></label>
+<label>Address<textarea name="address" required maxlength="300" rows="2"></textarea></label>
+<label>Notes (optional)<textarea name="notes" maxlength="300" rows="2"></textarea></label>
+<button class="light-button full" type="submit">REVIEW ORDER</button>
+<p class="tiny">This preview does not transmit orders. Connect a secure order service before accepting real customers.</p>
+</form><div id="orderResult" hidden></div></div></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
