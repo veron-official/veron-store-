@@ -1,1 +1,1 @@
-window.VERON_CONFIG={instagramUrl:"https://www.instagram.com/ver_onofficial/",tiktokUrl:"https://www.tiktok.com/@veron.official1",currency:"USD",supabaseUrl:"https://ytcjlvvwomalrnvjfdsl.supabase.co",supabasePublishableKey:"sb_publishable_5MXOWl6U9XOhmH-dHJtkLA_kWzR1ZAM"};
+window.VERON_CONFIG={instagramUrl:"https://www.instagram.com/ver_onofficial/",tiktokUrl:"https://www.tiktok.com/@veron.official1",currency:"EGP",supabaseUrl:"https://ytcjlvvwomalrnvjfdsl.supabase.co",supabasePublishableKey:"sb_publishable_5MXOWl6U9XOhmH-dHJtkLA_kWzR1ZAM"};
