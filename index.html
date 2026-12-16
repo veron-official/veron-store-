@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171614">
 <meta name="description" content="VÉRON — premium fashion. Beyond the ordinary."><title>VÉRON — Beyond the Ordinary</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
 </head><body>
@@ -14,5 +14,6 @@
 <footer><span>VÉRON® — BEYOND THE ORDINARY</span><span>EXCELLENCE · CONFIDENCE · ELEGANCE · STRENGTH · LUXURY</span><span>© 2026 VÉRON</span></footer>
 <div class="overlay" id="overlay"></div><aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>YOUR BAG</h3><button class="close" data-close>×</button></div><div class="cart-items" id="cartItems"></div><div class="drawer-bottom"><div class="total"><span>SUBTOTAL</span><strong id="subtotal">$0.00</strong></div><p class="tiny">Shipping, taxes and any import duties are calculated after destination details are provided.</p><button class="light-button full" id="checkoutBtn">CONTINUE TO CHECKOUT ↗</button></div></aside>
 <aside class="drawer" id="accountDrawer"><div class="drawer-head"><h3>YOUR VÉRON ACCOUNT</h3><button class="close" data-close>×</button></div><div class="drawer-form" id="accountContent">Connecting securely…</div></aside>
+<div class="modal product-modal" id="productModal"><div class="product-detail-card" id="productDetail"></div></div>
 <div class="modal" id="checkoutModal"><div class="modal-card"><button class="close modal-close" data-close>×</button><p class="eyebrow">VÉRON / ORDER DETAILS</p><h3>ORDER DETAILS</h3><form id="checkoutForm"><label>FULL NAME<input name="name" autocomplete="name" required></label><label>PHONE NUMBER<input name="phone" type="tel" autocomplete="tel" required></label><label>COUNTRY<input name="country" autocomplete="country-name" placeholder="Country" required></label><label>CITY<input name="city" required></label><label>FULL SHIPPING ADDRESS<textarea name="address" rows="3" required></textarea></label><label>POSTAL / ZIP CODE<input name="postal" autocomplete="postal-code" required></label><button class="light-button full" type="submit">PLACE ORDER REQUEST ↗</button></form><div id="orderResult" class="success" hidden></div><p class="tiny">Submitting creates a pending order request. Payment and carrier services are not activated.</p></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script></body></html>
